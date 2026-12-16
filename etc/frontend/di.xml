@@ -9,6 +9,13 @@
         </arguments>
     </type>
 
+    <!-- Workflow numbers must come from the Midpage config; the plain helper's BasePaymentConfig has no workflows -->
+    <type name="Billink\BillinkHyva\Plugin\Quote\PaymentUpdate">
+        <arguments>
+            <argument name="workflowHelper" xsi:type="object">MidpageWorkflowHelper</argument>
+        </arguments>
+    </type>
+
     <type name="Magento\Quote\Model\Quote\Payment">
         <plugin name="billink_trigger_data_update_after_payment_set" type="Billink\BillinkHyva\Plugin\Quote\PaymentPlugin" />
     </type>

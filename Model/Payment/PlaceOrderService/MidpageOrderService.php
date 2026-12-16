@@ -19,7 +19,7 @@ class MidpageOrderService extends AbstractPlaceOrderService
         CartManagementInterface $cartManagement,
         OrderRepositoryInterface $orderRepository,
         LoggerInterface $logger,
-        AbstractOrderData $orderData = null
+        ?AbstractOrderData $orderData = null
     ) {
         $this->orderRepository = $orderRepository;
         $this->logger = $logger;
